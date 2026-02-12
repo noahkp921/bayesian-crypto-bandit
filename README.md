@@ -25,7 +25,7 @@ To solve the **Exploration vs. Exploitation** tradeoff, the agent samples from e
 ---
 
 ## Live Dashboard
-![Project Demo](dashboard_demo.jpg)
+![Project Demo](dashboard.jpeg)
 *Figure 1: Real-time visualization of probability density functions (PDFs) for each strategy.*
 
 ---
